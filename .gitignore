@@ -1,0 +1,7 @@
+# holds your Apps Script URL and key - never commit
+DeskTasks.ini
+
+# build output and backups
+*.exe
+*.pdb
+*.bak
